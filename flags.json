@@ -1,0 +1,1629 @@
+{
+  "AD": {
+    "name": "Andorra",
+    "officialName": "Principality of Andorra",
+    "type": "country",
+    "region": "Europe"
+  },
+  "AE": {
+    "name": "United Arab Emirates",
+    "officialName": "United Arab Emirates",
+    "type": "country",
+    "region": "Asia"
+  },
+  "AF": {
+    "name": "Afghanistan",
+    "officialName": "Afghanistan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "AG": {
+    "name": "Antigua and Barbuda",
+    "officialName": "Antigua and Barbuda",
+    "type": "country",
+    "region": "Americas"
+  },
+  "AI": {
+    "name": "Anguilla",
+    "officialName": "Anguilla",
+    "type": "country",
+    "region": "Americas"
+  },
+  "AL": {
+    "name": "Albania",
+    "officialName": "Republic of Albania",
+    "type": "country",
+    "region": "Europe"
+  },
+  "AM": {
+    "name": "Armenia",
+    "officialName": "Republic of Armenia",
+    "type": "country",
+    "region": "Asia"
+  },
+  "AO": {
+    "name": "Angola",
+    "officialName": "Republic of Angola",
+    "type": "country",
+    "region": "Africa"
+  },
+  "AQ": {
+    "name": "Antarctica",
+    "officialName": "Antarctica",
+    "type": "country",
+    "region": null
+  },
+  "AR": {
+    "name": "Argentina",
+    "officialName": "Argentine Republic",
+    "type": "country",
+    "region": "Americas"
+  },
+  "ARAB": {
+    "name": "Arab League",
+    "officialName": "League of Arab States",
+    "type": "organization",
+    "region": null
+  },
+  "AS": {
+    "name": "American Samoa",
+    "officialName": "American Samoa",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "AT": {
+    "name": "Austria",
+    "officialName": "Republic of Austria",
+    "type": "country",
+    "region": "Europe"
+  },
+  "AU": {
+    "name": "Australia",
+    "officialName": "Australia",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "AW": {
+    "name": "Aruba",
+    "officialName": "Aruba",
+    "type": "country",
+    "region": "Americas"
+  },
+  "AX": {
+    "name": "Åland Islands",
+    "officialName": "Åland Islands",
+    "type": "country",
+    "region": "Europe"
+  },
+  "AZ": {
+    "name": "Azerbaijan",
+    "officialName": "Republic of Azerbaijan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "BA": {
+    "name": "Bosnia and Herzegovina",
+    "officialName": "Bosnia and Herzegovina",
+    "type": "country",
+    "region": "Europe"
+  },
+  "BB": {
+    "name": "Barbados",
+    "officialName": "Barbados",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BD": {
+    "name": "Bangladesh",
+    "officialName": "People's Republic of Bangladesh",
+    "type": "country",
+    "region": "Asia"
+  },
+  "BE": {
+    "name": "Belgium",
+    "officialName": "Kingdom of Belgium",
+    "type": "country",
+    "region": "Europe"
+  },
+  "BF": {
+    "name": "Burkina Faso",
+    "officialName": "Burkina Faso",
+    "type": "country",
+    "region": "Africa"
+  },
+  "BG": {
+    "name": "Bulgaria",
+    "officialName": "Republic of Bulgaria",
+    "type": "country",
+    "region": "Europe"
+  },
+  "BH": {
+    "name": "Bahrain",
+    "officialName": "Kingdom of Bahrain",
+    "type": "country",
+    "region": "Asia"
+  },
+  "BI": {
+    "name": "Burundi",
+    "officialName": "Republic of Burundi",
+    "type": "country",
+    "region": "Africa"
+  },
+  "BJ": {
+    "name": "Benin",
+    "officialName": "Republic of Benin",
+    "type": "country",
+    "region": "Africa"
+  },
+  "BL": {
+    "name": "Saint Barthélemy",
+    "officialName": "Saint Barthélemy",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BM": {
+    "name": "Bermuda",
+    "officialName": "Bermuda",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BN": {
+    "name": "Brunei",
+    "officialName": "Brunei Darussalam",
+    "type": "country",
+    "region": "Asia"
+  },
+  "BO": {
+    "name": "Bolivia",
+    "officialName": "Plurinational State of Bolivia",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BQ": {
+    "name": "Caribbean Netherlands",
+    "officialName": "Bonaire, Sint Eustatius and Saba",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BR": {
+    "name": "Brazil",
+    "officialName": "Federative Republic of Brazil",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BS": {
+    "name": "Bahamas",
+    "officialName": "Commonwealth of the Bahamas",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BT": {
+    "name": "Bhutan",
+    "officialName": "Kingdom of Bhutan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "BV": {
+    "name": "Bouvet Island",
+    "officialName": "Bouvet Island",
+    "type": "country",
+    "region": "Americas"
+  },
+  "BW": {
+    "name": "Botswana",
+    "officialName": "Republic of Botswana",
+    "type": "country",
+    "region": "Africa"
+  },
+  "BY": {
+    "name": "Belarus",
+    "officialName": "Republic of Belarus",
+    "type": "country",
+    "region": "Europe"
+  },
+  "BZ": {
+    "name": "Belize",
+    "officialName": "Belize",
+    "type": "country",
+    "region": "Americas"
+  },
+  "CA": {
+    "name": "Canada",
+    "officialName": "Canada",
+    "type": "country",
+    "region": "Americas"
+  },
+  "CC": {
+    "name": "Cocos (Keeling) Islands",
+    "officialName": "Cocos (Keeling) Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "CD": {
+    "name": "DR Congo",
+    "officialName": "Democratic Republic of the Congo",
+    "type": "country",
+    "region": "Africa"
+  },
+  "CEFTA": {
+    "name": "CEFTA",
+    "officialName": "Central European Free Trade Agreement",
+    "type": "organization",
+    "region": null
+  },
+  "CF": {
+    "name": "Central African Republic",
+    "officialName": "Central African Republic",
+    "type": "country",
+    "region": "Africa"
+  },
+  "CG": {
+    "name": "Congo",
+    "officialName": "Republic of the Congo",
+    "type": "country",
+    "region": "Africa"
+  },
+  "CH": {
+    "name": "Switzerland",
+    "officialName": "Swiss Confederation",
+    "type": "country",
+    "region": "Europe"
+  },
+  "CI": {
+    "name": "Côte d'Ivoire",
+    "officialName": "Republic of Côte d'Ivoire",
+    "type": "country",
+    "region": "Africa"
+  },
+  "CK": {
+    "name": "Cook Islands",
+    "officialName": "Cook Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "CL": {
+    "name": "Chile",
+    "officialName": "Republic of Chile",
+    "type": "country",
+    "region": "Americas"
+  },
+  "CM": {
+    "name": "Cameroon",
+    "officialName": "Republic of Cameroon",
+    "type": "country",
+    "region": "Africa"
+  },
+  "CN": {
+    "name": "China",
+    "officialName": "People's Republic of China",
+    "type": "country",
+    "region": "Asia"
+  },
+  "CO": {
+    "name": "Colombia",
+    "officialName": "Republic of Colombia",
+    "type": "country",
+    "region": "Americas"
+  },
+  "CP": {
+    "name": "Clipperton Island",
+    "officialName": "Clipperton Island",
+    "type": "reserved",
+    "region": "Americas",
+    "parent": "FR"
+  },
+  "CR": {
+    "name": "Costa Rica",
+    "officialName": "Republic of Costa Rica",
+    "type": "country",
+    "region": "Americas"
+  },
+  "CU": {
+    "name": "Cuba",
+    "officialName": "Republic of Cuba",
+    "type": "country",
+    "region": "Americas"
+  },
+  "CV": {
+    "name": "Cabo Verde",
+    "officialName": "Republic of Cabo Verde",
+    "type": "country",
+    "region": "Africa"
+  },
+  "CW": {
+    "name": "Curaçao",
+    "officialName": "Curaçao",
+    "type": "country",
+    "region": "Americas"
+  },
+  "CX": {
+    "name": "Christmas Island",
+    "officialName": "Christmas Island",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "CY": {
+    "name": "Cyprus",
+    "officialName": "Republic of Cyprus",
+    "type": "country",
+    "region": "Asia"
+  },
+  "CZ": {
+    "name": "Czechia",
+    "officialName": "Czech Republic",
+    "type": "country",
+    "region": "Europe"
+  },
+  "DE": {
+    "name": "Germany",
+    "officialName": "Federal Republic of Germany",
+    "type": "country",
+    "region": "Europe"
+  },
+  "DG": {
+    "name": "Diego Garcia",
+    "officialName": "Diego Garcia",
+    "type": "reserved",
+    "region": "Africa",
+    "parent": "IO"
+  },
+  "DJ": {
+    "name": "Djibouti",
+    "officialName": "Republic of Djibouti",
+    "type": "country",
+    "region": "Africa"
+  },
+  "DK": {
+    "name": "Denmark",
+    "officialName": "Kingdom of Denmark",
+    "type": "country",
+    "region": "Europe"
+  },
+  "DM": {
+    "name": "Dominica",
+    "officialName": "Commonwealth of Dominica",
+    "type": "country",
+    "region": "Americas"
+  },
+  "DO": {
+    "name": "Dominican Republic",
+    "officialName": "Dominican Republic",
+    "type": "country",
+    "region": "Americas"
+  },
+  "DZ": {
+    "name": "Algeria",
+    "officialName": "People's Democratic Republic of Algeria",
+    "type": "country",
+    "region": "Africa"
+  },
+  "EAC": {
+    "name": "East African Community",
+    "officialName": "East African Community",
+    "type": "organization",
+    "region": null
+  },
+  "EC": {
+    "name": "Ecuador",
+    "officialName": "Republic of Ecuador",
+    "type": "country",
+    "region": "Americas"
+  },
+  "EE": {
+    "name": "Estonia",
+    "officialName": "Republic of Estonia",
+    "type": "country",
+    "region": "Europe"
+  },
+  "EG": {
+    "name": "Egypt",
+    "officialName": "Arab Republic of Egypt",
+    "type": "country",
+    "region": "Africa"
+  },
+  "EH": {
+    "name": "Western Sahara",
+    "officialName": "Western Sahara",
+    "type": "country",
+    "region": "Africa"
+  },
+  "ER": {
+    "name": "Eritrea",
+    "officialName": "State of Eritrea",
+    "type": "country",
+    "region": "Africa"
+  },
+  "ES": {
+    "name": "Spain",
+    "officialName": "Kingdom of Spain",
+    "type": "country",
+    "region": "Europe"
+  },
+  "ES-CT": {
+    "name": "Catalonia",
+    "officialName": "Catalonia",
+    "type": "subdivision",
+    "region": "Europe",
+    "parent": "ES"
+  },
+  "ES-GA": {
+    "name": "Galicia",
+    "officialName": "Galicia",
+    "type": "subdivision",
+    "region": "Europe",
+    "parent": "ES"
+  },
+  "ES-PV": {
+    "name": "Basque Country",
+    "officialName": "Basque Country",
+    "type": "subdivision",
+    "region": "Europe",
+    "parent": "ES"
+  },
+  "ET": {
+    "name": "Ethiopia",
+    "officialName": "Federal Democratic Republic of Ethiopia",
+    "type": "country",
+    "region": "Africa"
+  },
+  "EU": {
+    "name": "European Union",
+    "officialName": "European Union",
+    "type": "organization",
+    "region": null
+  },
+  "FI": {
+    "name": "Finland",
+    "officialName": "Republic of Finland",
+    "type": "country",
+    "region": "Europe"
+  },
+  "FJ": {
+    "name": "Fiji",
+    "officialName": "Republic of Fiji",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "FK": {
+    "name": "Falkland Islands",
+    "officialName": "Falkland Islands",
+    "type": "country",
+    "region": "Americas"
+  },
+  "FM": {
+    "name": "Micronesia",
+    "officialName": "Federated States of Micronesia",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "FO": {
+    "name": "Faroe Islands",
+    "officialName": "Faroe Islands",
+    "type": "country",
+    "region": "Europe"
+  },
+  "FR": {
+    "name": "France",
+    "officialName": "French Republic",
+    "type": "country",
+    "region": "Europe"
+  },
+  "GA": {
+    "name": "Gabon",
+    "officialName": "Gabonese Republic",
+    "type": "country",
+    "region": "Africa"
+  },
+  "GB": {
+    "name": "United Kingdom",
+    "officialName": "United Kingdom of Great Britain and Northern Ireland",
+    "type": "country",
+    "region": "Europe"
+  },
+  "GB-ENG": {
+    "name": "England",
+    "officialName": "England",
+    "type": "subdivision",
+    "region": "Europe",
+    "parent": "GB"
+  },
+  "GB-NIR": {
+    "name": "Northern Ireland",
+    "officialName": "Northern Ireland",
+    "type": "subdivision",
+    "region": "Europe",
+    "parent": "GB"
+  },
+  "GB-SCT": {
+    "name": "Scotland",
+    "officialName": "Scotland",
+    "type": "subdivision",
+    "region": "Europe",
+    "parent": "GB"
+  },
+  "GB-WLS": {
+    "name": "Wales",
+    "officialName": "Wales",
+    "type": "subdivision",
+    "region": "Europe",
+    "parent": "GB"
+  },
+  "GD": {
+    "name": "Grenada",
+    "officialName": "Grenada",
+    "type": "country",
+    "region": "Americas"
+  },
+  "GE": {
+    "name": "Georgia",
+    "officialName": "Georgia",
+    "type": "country",
+    "region": "Asia"
+  },
+  "GF": {
+    "name": "French Guiana",
+    "officialName": "French Guiana",
+    "type": "country",
+    "region": "Americas"
+  },
+  "GG": {
+    "name": "Guernsey",
+    "officialName": "Guernsey",
+    "type": "country",
+    "region": "Europe"
+  },
+  "GH": {
+    "name": "Ghana",
+    "officialName": "Republic of Ghana",
+    "type": "country",
+    "region": "Africa"
+  },
+  "GI": {
+    "name": "Gibraltar",
+    "officialName": "Gibraltar",
+    "type": "country",
+    "region": "Europe"
+  },
+  "GL": {
+    "name": "Greenland",
+    "officialName": "Greenland",
+    "type": "country",
+    "region": "Americas"
+  },
+  "GM": {
+    "name": "Gambia",
+    "officialName": "Republic of the Gambia",
+    "type": "country",
+    "region": "Africa"
+  },
+  "GN": {
+    "name": "Guinea",
+    "officialName": "Republic of Guinea",
+    "type": "country",
+    "region": "Africa"
+  },
+  "GP": {
+    "name": "Guadeloupe",
+    "officialName": "Guadeloupe",
+    "type": "country",
+    "region": "Americas"
+  },
+  "GQ": {
+    "name": "Equatorial Guinea",
+    "officialName": "Republic of Equatorial Guinea",
+    "type": "country",
+    "region": "Africa"
+  },
+  "GR": {
+    "name": "Greece",
+    "officialName": "Hellenic Republic",
+    "type": "country",
+    "region": "Europe"
+  },
+  "GS": {
+    "name": "South Georgia and the South Sandwich Islands",
+    "officialName": "South Georgia and the South Sandwich Islands",
+    "type": "country",
+    "region": "Americas"
+  },
+  "GT": {
+    "name": "Guatemala",
+    "officialName": "Republic of Guatemala",
+    "type": "country",
+    "region": "Americas"
+  },
+  "GU": {
+    "name": "Guam",
+    "officialName": "Guam",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "GW": {
+    "name": "Guinea-Bissau",
+    "officialName": "Republic of Guinea-Bissau",
+    "type": "country",
+    "region": "Africa"
+  },
+  "GY": {
+    "name": "Guyana",
+    "officialName": "Republic of Guyana",
+    "type": "country",
+    "region": "Americas"
+  },
+  "HK": {
+    "name": "Hong Kong",
+    "officialName": "Hong Kong Special Administrative Region of China",
+    "type": "country",
+    "region": "Asia"
+  },
+  "HM": {
+    "name": "Heard Island and McDonald Islands",
+    "officialName": "Heard Island and McDonald Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "HN": {
+    "name": "Honduras",
+    "officialName": "Republic of Honduras",
+    "type": "country",
+    "region": "Americas"
+  },
+  "HR": {
+    "name": "Croatia",
+    "officialName": "Republic of Croatia",
+    "type": "country",
+    "region": "Europe"
+  },
+  "HT": {
+    "name": "Haiti",
+    "officialName": "Republic of Haiti",
+    "type": "country",
+    "region": "Americas"
+  },
+  "HU": {
+    "name": "Hungary",
+    "officialName": "Hungary",
+    "type": "country",
+    "region": "Europe"
+  },
+  "IC": {
+    "name": "Canary Islands",
+    "officialName": "Canary Islands",
+    "type": "reserved",
+    "region": "Africa",
+    "parent": "ES"
+  },
+  "ID": {
+    "name": "Indonesia",
+    "officialName": "Republic of Indonesia",
+    "type": "country",
+    "region": "Asia"
+  },
+  "IE": {
+    "name": "Ireland",
+    "officialName": "Ireland",
+    "type": "country",
+    "region": "Europe"
+  },
+  "IL": {
+    "name": "Israel",
+    "officialName": "State of Israel",
+    "type": "country",
+    "region": "Asia"
+  },
+  "IM": {
+    "name": "Isle of Man",
+    "officialName": "Isle of Man",
+    "type": "country",
+    "region": "Europe"
+  },
+  "IN": {
+    "name": "India",
+    "officialName": "Republic of India",
+    "type": "country",
+    "region": "Asia"
+  },
+  "IO": {
+    "name": "British Indian Ocean Territory",
+    "officialName": "British Indian Ocean Territory",
+    "type": "country",
+    "region": "Africa"
+  },
+  "IQ": {
+    "name": "Iraq",
+    "officialName": "Republic of Iraq",
+    "type": "country",
+    "region": "Asia"
+  },
+  "IR": {
+    "name": "Iran",
+    "officialName": "Islamic Republic of Iran",
+    "type": "country",
+    "region": "Asia"
+  },
+  "IS": {
+    "name": "Iceland",
+    "officialName": "Republic of Iceland",
+    "type": "country",
+    "region": "Europe"
+  },
+  "IT": {
+    "name": "Italy",
+    "officialName": "Italian Republic",
+    "type": "country",
+    "region": "Europe"
+  },
+  "JE": {
+    "name": "Jersey",
+    "officialName": "Jersey",
+    "type": "country",
+    "region": "Europe"
+  },
+  "JM": {
+    "name": "Jamaica",
+    "officialName": "Jamaica",
+    "type": "country",
+    "region": "Americas"
+  },
+  "JO": {
+    "name": "Jordan",
+    "officialName": "Hashemite Kingdom of Jordan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "JP": {
+    "name": "Japan",
+    "officialName": "Japan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "KE": {
+    "name": "Kenya",
+    "officialName": "Republic of Kenya",
+    "type": "country",
+    "region": "Africa"
+  },
+  "KG": {
+    "name": "Kyrgyzstan",
+    "officialName": "Kyrgyz Republic",
+    "type": "country",
+    "region": "Asia"
+  },
+  "KH": {
+    "name": "Cambodia",
+    "officialName": "Kingdom of Cambodia",
+    "type": "country",
+    "region": "Asia"
+  },
+  "KI": {
+    "name": "Kiribati",
+    "officialName": "Republic of Kiribati",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "KM": {
+    "name": "Comoros",
+    "officialName": "Union of the Comoros",
+    "type": "country",
+    "region": "Africa"
+  },
+  "KN": {
+    "name": "Saint Kitts and Nevis",
+    "officialName": "Saint Kitts and Nevis",
+    "type": "country",
+    "region": "Americas"
+  },
+  "KP": {
+    "name": "North Korea",
+    "officialName": "Democratic People's Republic of Korea",
+    "type": "country",
+    "region": "Asia"
+  },
+  "KR": {
+    "name": "South Korea",
+    "officialName": "Republic of Korea",
+    "type": "country",
+    "region": "Asia"
+  },
+  "KW": {
+    "name": "Kuwait",
+    "officialName": "State of Kuwait",
+    "type": "country",
+    "region": "Asia"
+  },
+  "KY": {
+    "name": "Cayman Islands",
+    "officialName": "Cayman Islands",
+    "type": "country",
+    "region": "Americas"
+  },
+  "KZ": {
+    "name": "Kazakhstan",
+    "officialName": "Republic of Kazakhstan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "LA": {
+    "name": "Laos",
+    "officialName": "Lao People's Democratic Republic",
+    "type": "country",
+    "region": "Asia"
+  },
+  "LB": {
+    "name": "Lebanon",
+    "officialName": "Lebanese Republic",
+    "type": "country",
+    "region": "Asia"
+  },
+  "LC": {
+    "name": "Saint Lucia",
+    "officialName": "Saint Lucia",
+    "type": "country",
+    "region": "Americas"
+  },
+  "LI": {
+    "name": "Liechtenstein",
+    "officialName": "Principality of Liechtenstein",
+    "type": "country",
+    "region": "Europe"
+  },
+  "LK": {
+    "name": "Sri Lanka",
+    "officialName": "Democratic Socialist Republic of Sri Lanka",
+    "type": "country",
+    "region": "Asia"
+  },
+  "LR": {
+    "name": "Liberia",
+    "officialName": "Republic of Liberia",
+    "type": "country",
+    "region": "Africa"
+  },
+  "LS": {
+    "name": "Lesotho",
+    "officialName": "Kingdom of Lesotho",
+    "type": "country",
+    "region": "Africa"
+  },
+  "LT": {
+    "name": "Lithuania",
+    "officialName": "Republic of Lithuania",
+    "type": "country",
+    "region": "Europe"
+  },
+  "LU": {
+    "name": "Luxembourg",
+    "officialName": "Grand Duchy of Luxembourg",
+    "type": "country",
+    "region": "Europe"
+  },
+  "LV": {
+    "name": "Latvia",
+    "officialName": "Republic of Latvia",
+    "type": "country",
+    "region": "Europe"
+  },
+  "LY": {
+    "name": "Libya",
+    "officialName": "Libya",
+    "type": "country",
+    "region": "Africa"
+  },
+  "MA": {
+    "name": "Morocco",
+    "officialName": "Kingdom of Morocco",
+    "type": "country",
+    "region": "Africa"
+  },
+  "MC": {
+    "name": "Monaco",
+    "officialName": "Principality of Monaco",
+    "type": "country",
+    "region": "Europe"
+  },
+  "MD": {
+    "name": "Moldova",
+    "officialName": "Republic of Moldova",
+    "type": "country",
+    "region": "Europe"
+  },
+  "ME": {
+    "name": "Montenegro",
+    "officialName": "Montenegro",
+    "type": "country",
+    "region": "Europe"
+  },
+  "MF": {
+    "name": "Saint Martin",
+    "officialName": "Saint Martin (French part)",
+    "type": "country",
+    "region": "Americas"
+  },
+  "MG": {
+    "name": "Madagascar",
+    "officialName": "Republic of Madagascar",
+    "type": "country",
+    "region": "Africa"
+  },
+  "MH": {
+    "name": "Marshall Islands",
+    "officialName": "Republic of the Marshall Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "MK": {
+    "name": "North Macedonia",
+    "officialName": "Republic of North Macedonia",
+    "type": "country",
+    "region": "Europe"
+  },
+  "ML": {
+    "name": "Mali",
+    "officialName": "Republic of Mali",
+    "type": "country",
+    "region": "Africa"
+  },
+  "MM": {
+    "name": "Myanmar",
+    "officialName": "Republic of the Union of Myanmar",
+    "type": "country",
+    "region": "Asia"
+  },
+  "MN": {
+    "name": "Mongolia",
+    "officialName": "Mongolia",
+    "type": "country",
+    "region": "Asia"
+  },
+  "MO": {
+    "name": "Macao",
+    "officialName": "Macao Special Administrative Region of China",
+    "type": "country",
+    "region": "Asia"
+  },
+  "MP": {
+    "name": "Northern Mariana Islands",
+    "officialName": "Commonwealth of the Northern Mariana Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "MQ": {
+    "name": "Martinique",
+    "officialName": "Martinique",
+    "type": "country",
+    "region": "Americas"
+  },
+  "MR": {
+    "name": "Mauritania",
+    "officialName": "Islamic Republic of Mauritania",
+    "type": "country",
+    "region": "Africa"
+  },
+  "MS": {
+    "name": "Montserrat",
+    "officialName": "Montserrat",
+    "type": "country",
+    "region": "Americas"
+  },
+  "MT": {
+    "name": "Malta",
+    "officialName": "Republic of Malta",
+    "type": "country",
+    "region": "Europe"
+  },
+  "MU": {
+    "name": "Mauritius",
+    "officialName": "Republic of Mauritius",
+    "type": "country",
+    "region": "Africa"
+  },
+  "MV": {
+    "name": "Maldives",
+    "officialName": "Republic of Maldives",
+    "type": "country",
+    "region": "Asia"
+  },
+  "MW": {
+    "name": "Malawi",
+    "officialName": "Republic of Malawi",
+    "type": "country",
+    "region": "Africa"
+  },
+  "MX": {
+    "name": "Mexico",
+    "officialName": "United Mexican States",
+    "type": "country",
+    "region": "Americas"
+  },
+  "MY": {
+    "name": "Malaysia",
+    "officialName": "Malaysia",
+    "type": "country",
+    "region": "Asia"
+  },
+  "MZ": {
+    "name": "Mozambique",
+    "officialName": "Republic of Mozambique",
+    "type": "country",
+    "region": "Africa"
+  },
+  "NA": {
+    "name": "Namibia",
+    "officialName": "Republic of Namibia",
+    "type": "country",
+    "region": "Africa"
+  },
+  "NC": {
+    "name": "New Caledonia",
+    "officialName": "New Caledonia",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "NE": {
+    "name": "Niger",
+    "officialName": "Republic of the Niger",
+    "type": "country",
+    "region": "Africa"
+  },
+  "NF": {
+    "name": "Norfolk Island",
+    "officialName": "Norfolk Island",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "NG": {
+    "name": "Nigeria",
+    "officialName": "Federal Republic of Nigeria",
+    "type": "country",
+    "region": "Africa"
+  },
+  "NI": {
+    "name": "Nicaragua",
+    "officialName": "Republic of Nicaragua",
+    "type": "country",
+    "region": "Americas"
+  },
+  "NL": {
+    "name": "Netherlands",
+    "officialName": "Kingdom of the Netherlands",
+    "type": "country",
+    "region": "Europe"
+  },
+  "NO": {
+    "name": "Norway",
+    "officialName": "Kingdom of Norway",
+    "type": "country",
+    "region": "Europe"
+  },
+  "NP": {
+    "name": "Nepal",
+    "officialName": "Federal Democratic Republic of Nepal",
+    "type": "country",
+    "region": "Asia"
+  },
+  "NR": {
+    "name": "Nauru",
+    "officialName": "Republic of Nauru",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "NU": {
+    "name": "Niue",
+    "officialName": "Niue",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "NZ": {
+    "name": "New Zealand",
+    "officialName": "New Zealand",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "OM": {
+    "name": "Oman",
+    "officialName": "Sultanate of Oman",
+    "type": "country",
+    "region": "Asia"
+  },
+  "PA": {
+    "name": "Panama",
+    "officialName": "Republic of Panama",
+    "type": "country",
+    "region": "Americas"
+  },
+  "PE": {
+    "name": "Peru",
+    "officialName": "Republic of Peru",
+    "type": "country",
+    "region": "Americas"
+  },
+  "PF": {
+    "name": "French Polynesia",
+    "officialName": "French Polynesia",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "PG": {
+    "name": "Papua New Guinea",
+    "officialName": "Independent State of Papua New Guinea",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "PH": {
+    "name": "Philippines",
+    "officialName": "Republic of the Philippines",
+    "type": "country",
+    "region": "Asia"
+  },
+  "PK": {
+    "name": "Pakistan",
+    "officialName": "Islamic Republic of Pakistan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "PL": {
+    "name": "Poland",
+    "officialName": "Republic of Poland",
+    "type": "country",
+    "region": "Europe"
+  },
+  "PM": {
+    "name": "Saint Pierre and Miquelon",
+    "officialName": "Saint Pierre and Miquelon",
+    "type": "country",
+    "region": "Americas"
+  },
+  "PN": {
+    "name": "Pitcairn Islands",
+    "officialName": "Pitcairn Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "PR": {
+    "name": "Puerto Rico",
+    "officialName": "Puerto Rico",
+    "type": "country",
+    "region": "Americas"
+  },
+  "PS": {
+    "name": "Palestine",
+    "officialName": "State of Palestine",
+    "type": "country",
+    "region": "Asia"
+  },
+  "PT": {
+    "name": "Portugal",
+    "officialName": "Portuguese Republic",
+    "type": "country",
+    "region": "Europe"
+  },
+  "PW": {
+    "name": "Palau",
+    "officialName": "Republic of Palau",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "PY": {
+    "name": "Paraguay",
+    "officialName": "Republic of Paraguay",
+    "type": "country",
+    "region": "Americas"
+  },
+  "QA": {
+    "name": "Qatar",
+    "officialName": "State of Qatar",
+    "type": "country",
+    "region": "Asia"
+  },
+  "RE": {
+    "name": "Réunion",
+    "officialName": "Réunion",
+    "type": "country",
+    "region": "Africa"
+  },
+  "RO": {
+    "name": "Romania",
+    "officialName": "Romania",
+    "type": "country",
+    "region": "Europe"
+  },
+  "RS": {
+    "name": "Serbia",
+    "officialName": "Republic of Serbia",
+    "type": "country",
+    "region": "Europe"
+  },
+  "RU": {
+    "name": "Russia",
+    "officialName": "Russian Federation",
+    "type": "country",
+    "region": "Europe"
+  },
+  "RW": {
+    "name": "Rwanda",
+    "officialName": "Republic of Rwanda",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SA": {
+    "name": "Saudi Arabia",
+    "officialName": "Kingdom of Saudi Arabia",
+    "type": "country",
+    "region": "Asia"
+  },
+  "SB": {
+    "name": "Solomon Islands",
+    "officialName": "Solomon Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "SC": {
+    "name": "Seychelles",
+    "officialName": "Republic of Seychelles",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SD": {
+    "name": "Sudan",
+    "officialName": "Republic of the Sudan",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SE": {
+    "name": "Sweden",
+    "officialName": "Kingdom of Sweden",
+    "type": "country",
+    "region": "Europe"
+  },
+  "SG": {
+    "name": "Singapore",
+    "officialName": "Republic of Singapore",
+    "type": "country",
+    "region": "Asia"
+  },
+  "SH": {
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "officialName": "Saint Helena, Ascension and Tristan da Cunha",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SH-AC": {
+    "name": "Ascension Island",
+    "officialName": "Ascension Island",
+    "type": "subdivision",
+    "region": "Africa",
+    "parent": "SH"
+  },
+  "SH-HL": {
+    "name": "Saint Helena",
+    "officialName": "Saint Helena",
+    "type": "subdivision",
+    "region": "Africa",
+    "parent": "SH"
+  },
+  "SH-TA": {
+    "name": "Tristan da Cunha",
+    "officialName": "Tristan da Cunha",
+    "type": "subdivision",
+    "region": "Africa",
+    "parent": "SH"
+  },
+  "SI": {
+    "name": "Slovenia",
+    "officialName": "Republic of Slovenia",
+    "type": "country",
+    "region": "Europe"
+  },
+  "SJ": {
+    "name": "Svalbard and Jan Mayen",
+    "officialName": "Svalbard and Jan Mayen",
+    "type": "country",
+    "region": "Europe"
+  },
+  "SK": {
+    "name": "Slovakia",
+    "officialName": "Slovak Republic",
+    "type": "country",
+    "region": "Europe"
+  },
+  "SL": {
+    "name": "Sierra Leone",
+    "officialName": "Republic of Sierra Leone",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SM": {
+    "name": "San Marino",
+    "officialName": "Republic of San Marino",
+    "type": "country",
+    "region": "Europe"
+  },
+  "SN": {
+    "name": "Senegal",
+    "officialName": "Republic of Senegal",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SO": {
+    "name": "Somalia",
+    "officialName": "Federal Republic of Somalia",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SR": {
+    "name": "Suriname",
+    "officialName": "Republic of Suriname",
+    "type": "country",
+    "region": "Americas"
+  },
+  "SS": {
+    "name": "South Sudan",
+    "officialName": "Republic of South Sudan",
+    "type": "country",
+    "region": "Africa"
+  },
+  "ST": {
+    "name": "São Tomé and Príncipe",
+    "officialName": "Democratic Republic of São Tomé and Príncipe",
+    "type": "country",
+    "region": "Africa"
+  },
+  "SV": {
+    "name": "El Salvador",
+    "officialName": "Republic of El Salvador",
+    "type": "country",
+    "region": "Americas"
+  },
+  "SX": {
+    "name": "Sint Maarten",
+    "officialName": "Sint Maarten (Dutch part)",
+    "type": "country",
+    "region": "Americas"
+  },
+  "SY": {
+    "name": "Syria",
+    "officialName": "Syrian Arab Republic",
+    "type": "country",
+    "region": "Asia"
+  },
+  "SZ": {
+    "name": "Eswatini",
+    "officialName": "Kingdom of Eswatini",
+    "type": "country",
+    "region": "Africa"
+  },
+  "TC": {
+    "name": "Turks and Caicos Islands",
+    "officialName": "Turks and Caicos Islands",
+    "type": "country",
+    "region": "Americas"
+  },
+  "TD": {
+    "name": "Chad",
+    "officialName": "Republic of Chad",
+    "type": "country",
+    "region": "Africa"
+  },
+  "TF": {
+    "name": "French Southern Territories",
+    "officialName": "French Southern and Antarctic Lands",
+    "type": "country",
+    "region": "Africa"
+  },
+  "TG": {
+    "name": "Togo",
+    "officialName": "Togolese Republic",
+    "type": "country",
+    "region": "Africa"
+  },
+  "TH": {
+    "name": "Thailand",
+    "officialName": "Kingdom of Thailand",
+    "type": "country",
+    "region": "Asia"
+  },
+  "TJ": {
+    "name": "Tajikistan",
+    "officialName": "Republic of Tajikistan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "TK": {
+    "name": "Tokelau",
+    "officialName": "Tokelau",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "TL": {
+    "name": "Timor-Leste",
+    "officialName": "Democratic Republic of Timor-Leste",
+    "type": "country",
+    "region": "Asia"
+  },
+  "TM": {
+    "name": "Turkmenistan",
+    "officialName": "Turkmenistan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "TN": {
+    "name": "Tunisia",
+    "officialName": "Republic of Tunisia",
+    "type": "country",
+    "region": "Africa"
+  },
+  "TO": {
+    "name": "Tonga",
+    "officialName": "Kingdom of Tonga",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "TR": {
+    "name": "Türkiye",
+    "officialName": "Republic of Türkiye",
+    "type": "country",
+    "region": "Asia"
+  },
+  "TT": {
+    "name": "Trinidad and Tobago",
+    "officialName": "Republic of Trinidad and Tobago",
+    "type": "country",
+    "region": "Americas"
+  },
+  "TV": {
+    "name": "Tuvalu",
+    "officialName": "Tuvalu",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "TW": {
+    "name": "Taiwan",
+    "officialName": "Taiwan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "TZ": {
+    "name": "Tanzania",
+    "officialName": "United Republic of Tanzania",
+    "type": "country",
+    "region": "Africa"
+  },
+  "UA": {
+    "name": "Ukraine",
+    "officialName": "Ukraine",
+    "type": "country",
+    "region": "Europe"
+  },
+  "UG": {
+    "name": "Uganda",
+    "officialName": "Republic of Uganda",
+    "type": "country",
+    "region": "Africa"
+  },
+  "UM": {
+    "name": "U.S. Minor Outlying Islands",
+    "officialName": "United States Minor Outlying Islands",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "UN": {
+    "name": "United Nations",
+    "officialName": "United Nations",
+    "type": "organization",
+    "region": null
+  },
+  "US": {
+    "name": "United States",
+    "officialName": "United States of America",
+    "type": "country",
+    "region": "Americas"
+  },
+  "UY": {
+    "name": "Uruguay",
+    "officialName": "Eastern Republic of Uruguay",
+    "type": "country",
+    "region": "Americas"
+  },
+  "UZ": {
+    "name": "Uzbekistan",
+    "officialName": "Republic of Uzbekistan",
+    "type": "country",
+    "region": "Asia"
+  },
+  "VA": {
+    "name": "Vatican City",
+    "officialName": "Vatican City State",
+    "type": "country",
+    "region": "Europe"
+  },
+  "VC": {
+    "name": "Saint Vincent and the Grenadines",
+    "officialName": "Saint Vincent and the Grenadines",
+    "type": "country",
+    "region": "Americas"
+  },
+  "VE": {
+    "name": "Venezuela",
+    "officialName": "Bolivarian Republic of Venezuela",
+    "type": "country",
+    "region": "Americas"
+  },
+  "VG": {
+    "name": "British Virgin Islands",
+    "officialName": "British Virgin Islands",
+    "type": "country",
+    "region": "Americas"
+  },
+  "VI": {
+    "name": "U.S. Virgin Islands",
+    "officialName": "United States Virgin Islands",
+    "type": "country",
+    "region": "Americas"
+  },
+  "VN": {
+    "name": "Vietnam",
+    "officialName": "Socialist Republic of Viet Nam",
+    "type": "country",
+    "region": "Asia"
+  },
+  "VU": {
+    "name": "Vanuatu",
+    "officialName": "Republic of Vanuatu",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "WF": {
+    "name": "Wallis and Futuna",
+    "officialName": "Wallis and Futuna",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "WS": {
+    "name": "Samoa",
+    "officialName": "Independent State of Samoa",
+    "type": "country",
+    "region": "Oceania"
+  },
+  "XK": {
+    "name": "Kosovo",
+    "officialName": "Republic of Kosovo",
+    "type": "user-assigned",
+    "region": "Europe"
+  },
+  "XX": {
+    "name": "Unknown",
+    "officialName": "Unknown",
+    "type": "placeholder",
+    "region": null
+  },
+  "YE": {
+    "name": "Yemen",
+    "officialName": "Republic of Yemen",
+    "type": "country",
+    "region": "Asia"
+  },
+  "YT": {
+    "name": "Mayotte",
+    "officialName": "Mayotte",
+    "type": "country",
+    "region": "Africa"
+  },
+  "ZA": {
+    "name": "South Africa",
+    "officialName": "Republic of South Africa",
+    "type": "country",
+    "region": "Africa"
+  },
+  "ZM": {
+    "name": "Zambia",
+    "officialName": "Republic of Zambia",
+    "type": "country",
+    "region": "Africa"
+  },
+  "ZW": {
+    "name": "Zimbabwe",
+    "officialName": "Republic of Zimbabwe",
+    "type": "country",
+    "region": "Africa"
+  }
+}
