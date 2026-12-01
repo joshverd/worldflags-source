@@ -13,6 +13,10 @@ flags/
 
 Most file names are uppercase ISO 3166-1 alpha-2 country codes.
 
+The website at worldflags.io lives in a separate repository,
+[worldflags-lander](https://github.com/joshverd/worldflags-lander). Fixes to the landing page go there;
+fixes to a flag or to `flags.json` go here.
+
 ## Repository layout
 
 | Path | What it is |
