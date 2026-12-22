@@ -22,6 +22,7 @@ fixes to a flag or to `flags.json` go here.
 | Path | What it is |
 |---|---|
 | `flags/` | One SVG per flag, named `{CODE}.svg`. |
+| `flags/LICENSE` | MIT license for the SVGs, from flag-icons. |
 | `flags.json` | Metadata for every flag: names, type, region, parent. |
 | `types.ts` | TypeScript types for `flags.json`. |
 
@@ -151,3 +152,9 @@ const flagUrl = (code: string) => `https://worldflags.io/${code}`;
 3. If you need a new `type` or `region` value, add it to `types.ts` and to the tables in this README
    in the same change.
 4. Removing a flag means deleting both the SVG and its `flags.json` entry.
+
+## Credits and license
+
+The SVGs in `flags/` come from [flag-icons](https://github.com/lipis/flag-icons) by Panayiotis Lipiridis,
+used under the MIT license. The full text is in [`flags/LICENSE`](flags/LICENSE); keep it with the files
+if you copy or self-host them.
